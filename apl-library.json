@@ -1,0 +1,20 @@
+{
+  "name": "configobj",
+  "package": "configobj",
+  "version": "1.0.0",
+  "title": "مكتبة configobj — ملفات الإعداد للغة APL",
+  "description": "ملفات الإعداد. كلمات عربية للغة APL تلف حزمة configobj.",
+  "entry": "configobj_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "configobj"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "configobj"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-configobj"
+}
